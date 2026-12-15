@@ -2,6 +2,8 @@
 
 A NumPy implementation of a neural network that learns to recognize handwritten digits from 28 × 28 grayscale images.
 
+**[▶ Try the live demo](https://angks.github.io/Neural-Network-from-Scratch/)**
+
 Open [script.ipynb](script.ipynb) in Jupyter with NumPy, pandas and Matplotlib installed. Run it from the repository root so the notebook can find `data/train.csv`.
 
 The notebook shuffles the labeled rows and reserves 1,000 for validation. Each of the 41,000 training images becomes a vector of 784 intensities. A hidden layer of ten ReLU units feeds ten softmax outputs, one per digit. Follow the forward pass, backpropagation and gradient updates in sequence.
