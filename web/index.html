@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Digit reader · Kah Shin</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><strong>◆ &nbsp; KAH SHIN</strong><a href="https://github.com/AngKS/Neural-Network-from-Scratch">View source ↗</a></header>
+<main><div class="tag">Neural networks / 05</div><h1>Digit reader</h1><p>Draw one large digit in the square. The network scores all ten possibilities as you draw. Try a different handwriting style to see what changes.</p>
+<section><div class="work"><div><canvas id="pad" width="280" height="280" aria-label="Draw a digit here"></canvas><div class="row"><button id="clear">Clear</button><button id="sample">Try a 7</button></div></div>
+<div><small>Prediction &nbsp; <output id="guess" aria-live="polite">—</output></small><div id="bars"></div></div></div>
+<p>784 pixels → 10 hidden units → 10 classes</p>
+This small model was trained separately on the repository’s MNIST data. The bars show model probabilities. Even a confident prediction can be wrong.</section></main>
+<footer>AngKS / Neural-Network-from-Scratch &nbsp; · &nbsp; Runs locally in your browser</footer>
+<script src="model.js"></script>
+<script src="app.js"></script></body></html>

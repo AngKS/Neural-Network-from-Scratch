@@ -1,25 +1,15 @@
-# Building a Simple Neural Network from Scratch
+# Handwritten digits from scratch
 
-[Video: Building a Neural Network from SCRATCH](https://www.youtube.com/watch?v=w8yWXqWQYmU)
+A NumPy implementation of a neural network that learns to recognize handwritten digits from 28 × 28 grayscale images.
 
-[Dataset: Kaggle Digit Recognizer Dataset](https://www.kaggle.com/c/digit-recognizer/data)
+Open [script.ipynb](script.ipynb) in Jupyter with NumPy, pandas and Matplotlib installed. Run it from the repository root so the notebook can find `data/train.csv`.
 
-The tutorial teaches you to build a simple Neural Network for the MNIST hand writing dataset using only Numpy, PANDAS and Matplotlib.
+The notebook shuffles the labeled rows and reserves 1,000 for validation. Each of the 41,000 training images becomes a vector of 784 intensities. A hidden layer of ten ReLU units feeds ten softmax outputs, one per digit. Follow the forward pass, backpropagation and gradient updates in sequence.
 
-## Dataset
-Each image is 28x28 pixels; with a total of 784 pixels per image in total. Each pixel has a pixel-value btween 0-255 (0 indicating that it is completely black, and 255 indicating that it is completely white)
+[Video tutorial](https://www.youtube.com/watch?v=w8yWXqWQYmU) · [Kaggle Digit Recognizer data](https://www.kaggle.com/c/digit-recognizer/data)
 
-## Pre-Processing
-After using pandas to load the CSV dataset, I converted the pandas dataframe of values to a numpy array to uitilize the matrix functions of Numpy.
+## Browser demo
 
-The dataset is first shuffle before being split into training and validation data.
-- The training dataset has 41000 rows of data
-- The validation dataset has 1000 rows of data
+Download or clone this repository and open [web/index.html](web/index.html) in a browser. The demo runs locally without a build step.
 
-The data are all labelled with a label from (0 - 9) indicating the 10 different handwritten digits in the dataset.
-
-
-
-## Neural Network
-The Neural Network consists of 1 input layer, 1 hidden layer and 1 output layer.
-
+Draw a single digit to see the ten output probabilities. This demo uses a separately trained scikit-learn MLPClassifier with the same 784 → 10 → 10 layout, trained on the first 41,000 examples with random seed 42 and 35 epochs. The exported weights live in web/model.js. Drawings stay on your device.
